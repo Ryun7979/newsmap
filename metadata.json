@@ -1,0 +1,5 @@
+{
+  "name": "NewsMap0.0.3",
+  "description": "A real-time map visualizer for Japanese news events, powered by Gemini and Google Search.",
+  "requestFramePermissions": []
+}

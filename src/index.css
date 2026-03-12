@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Orbitron", sans-serif;
+  
+  --color-cyber-black: #050505;
+  --color-cyber-dark: #0d0d0d;
+  --color-cyber-cyan: #00f3ff;
+  --color-cyber-magenta: #ff00ff;
+  --color-cyber-yellow: #f3ff00;
+  --color-cyber-green: #39ff14;
+}
+
+@layer base {
+  body {
+    @apply bg-cyber-black text-slate-300;
+  }
+}
+
+.neon-border {
+  box-shadow: 0 0 5px var(--color-cyber-cyan), 0 0 10px var(--color-cyber-cyan);
+}
+
+.neon-text-cyan {
+  text-shadow: 0 0 5px var(--color-cyber-cyan), 0 0 10px var(--color-cyber-cyan);
+}
+
+.neon-text-magenta {
+  text-shadow: 0 0 5px var(--color-cyber-magenta), 0 0 10px var(--color-cyber-magenta);
+}
